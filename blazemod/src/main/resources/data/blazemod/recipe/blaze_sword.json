@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "P",
+    "R"
+  ],
+  "key": {
+    "P": "minecraft:blaze_powder",
+    "R": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "minecraft:golden_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "blazemod_item": "blaze_sword"
+      },
+      "minecraft:custom_name": {
+        "text": "Blaze Sword",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_damage": 1561
+    }
+  }
+}

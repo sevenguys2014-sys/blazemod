@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LDL",
+    "DDD",
+    "LDL"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "minecraft:villager_spawn_egg",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "blazemod_item": "worker_contract"
+      },
+      "minecraft:custom_name": {
+        "text": "Worker Contract",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Right-click ground to summon a Worker",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Pay him Iron, Emeralds, or Diamonds — or else!",
+          "color": "red",
+          "italic": false
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

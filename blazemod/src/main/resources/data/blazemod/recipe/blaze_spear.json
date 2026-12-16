@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  R",
+    " R ",
+    "R  "
+  ],
+  "key": {
+    "R": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "blazemod_item": "blaze_spear"
+      },
+      "minecraft:custom_name": {
+        "text": "Blaze Spear",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Forged purely from Blaze Rods",
+          "color": "yellow",
+          "italic": false
+        },
+        {
+          "text": "Ignites targets & launches Fireball on right-click",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_damage": 1561
+    }
+  }
+}
